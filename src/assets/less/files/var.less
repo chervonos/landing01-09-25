@@ -1,0 +1,65 @@
+
+
+@font_main_1: "Merriweather", serif;
+@font_main_2: "Varta", sans-serif;
+
+
+
+
+@fontsize_main_1: 18px;
+
+
+
+
+
+@color_main_1: #706458;
+@color_main_2: #ffffff;
+@color_main_3: #a06056;
+@color_main_4: #534b42;
+@color_main_5: #f3eee8;
+
+
+
+
+@color_add_1: #000000;
+@color_add_2: #fdfaf9;
+@color_add_3: #534B42;
+
+
+
+
+
+
+
+
+
+
+@content_section: 1170px;
+
+
+@transition_button: 0.4s;
+
+
+/*adaptive*/
+@fontsize_main_1_adaptive: 16px;
+
+@content_section_1_tablet: 96%;
+@content_section_1_mobile: 94%;
+@content_section_wrapper_mobile: 100%;
+
+.responsive(@maxWidth; @rules) {
+  @media only screen and (max-width: @maxWidth) {
+    @rules();
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
